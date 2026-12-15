@@ -13,10 +13,9 @@ conda create -n travel  python==3.11 -y
 conda activate travel
 
 ```
-3. Install the requiremnets
+3. Install the requirements
 ```bash
-pip install -r requiremnets.txt
-
+pip install -r requirements.txt
 ```
 
 
